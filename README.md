@@ -3,20 +3,10 @@ HNGi7_Team_Titans-Hotel-2
 
 
 Hotel Template Design
-(https://www.figma.com/file/kpguQ0fqtFP2LFmWQdkynA/HNG-i7-Task-2?node-id=34:221).  
 
-
-----------
-
-Images
-https://github.com/Josephatada/Design-Assets-Team--Titan-  
 
 
 ----------
-
-
-😎😎😎😎😎😎😎😎😎😎😎😎😎
-
 
 
 <i class="icon-book"></i> Pages
